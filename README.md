@@ -1,9 +1,10 @@
 
 # 🎨 ESTUDIO B13 - Thebelaspro
 
-### 🔥 Fotografía · Pintura · Diseño · Música 🔥
+### 🔥 Fotografía · Pintura · 
+  ###Diseño · Música 🔥
 
-> "El momento exacto, con amor."
+> "El momento exacto."
 
 ---
 
