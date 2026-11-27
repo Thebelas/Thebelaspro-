@@ -25,9 +25,11 @@ Artista de la CDMX. Hago arte que se siente, no solo que se ve.
 ## 📱 Contáctame
 - 📸 Instagram: @the_belas_mas_pro
 - 💬 WhatsApp: Escríbeme para cotizar tu cuadro o tu sesión
-- 🌐 Mi página: Aquí mismo en GitHub
+- 🌐 Mi página: Aquí mismo en GitHub              https://gallery-glow-stories.lovable.app/
 
 ---
 
-### ✨ ESTUDIO B13 - Donde nace el arte ✨
-**#Thebelaspro #EstudioB13 #ElMomentoExacto**
+### ✨ ESTUDIO B13  ✨
+###. Donde nace el arte 
+**#Thebelaspro #EstudioB13 
+    #ElMomentoExacto**
