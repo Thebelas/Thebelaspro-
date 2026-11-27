@@ -2,7 +2,7 @@
 # 🎨 ESTUDIO B13 - Thebelaspro
 
 ### 🔥 Fotografía · Pintura · 
-  ###Diseño · Música 🔥
+          Diseño · Música 🔥
 
 > "El momento exacto."
 
@@ -31,6 +31,6 @@ Artista de la CDMX. Hago arte que se siente, no solo que se ve.
 ---
 
 ### ✨ ESTUDIO B13  ✨
-###. Donde nace el arte 
+    Donde nace el arte 
 **#Thebelaspro #EstudioB13 
     #ElMomentoExacto**
