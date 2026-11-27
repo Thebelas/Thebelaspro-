@@ -1,8 +1,7 @@
 
 # 🎨 ESTUDIO B13 - Thebelaspro
 
-### 🔥 Fotografía · Pintura · 
-          Diseño · Música 🔥
+### 🔥 Fotografía · Pintura · Diseño · Música 🔥
 
 > "El momento exacto."
 
@@ -25,7 +24,7 @@ Artista de la CDMX. Hago arte que se siente, no solo que se ve.
 
 ## 📱 Contáctame
 - 📸 Instagram: @the_belas_mas_pro
-- 💬 WhatsApp: Escríbeme para cotizar tu cuadro o tu sesión
+- 💬 WhatsApp: Escríbeme para cotizar tu cuadro
 - 🌐 Mi página: Aquí mismo en GitHub              https://gallery-glow-stories.lovable.app/
 
 ---
