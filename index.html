@@ -1,36 +1,59 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Belas - Mi Cuadro del Mar</title>
+<title>Thebelaspro - Fotografía · Pintura · Diseño</title>
 <style>
-body { margin:0; font-family: Arial; background:#0b1026; color:white; text-align:center; }
-header { padding:40px 20px; background: linear-gradient(to bottom, #7b2ff7, #ff6b9d, #ff9a3d); }
-h1 { font-size:32px; margin:0; }
-p { font-size:18px; }
-.cuadro { background:white; color:#222; margin:20px; padding:20px; border-radius:20px; }
-.cuadro h2 { color:#7b2ff7; }
-.boton { display:block; background:#25D366; color:white; padding:15px; margin:15px; border-radius:15px; text-decoration:none; font-weight:bold; font-size:18px; }
-.boton2 { background:#7b2ff7; }
+  body{margin:0;background:#f5efe6;font-family:Georgia,serif;text-align:center;color:#222}
+  .top{padding:40px 20px 10px}
+  .top h1{font-size:52px;margin:0;font-weight:900;letter-spacing:-1px}
+  .top p{font-size:18px;color:#7a7268;letter-spacing:3px;margin:10px 0 30px}
+  .galeria{max-width:600px;margin:0 auto;padding:0 15px}
+  .marco{background:#fff;padding:15px;border-radius:4px;box-shadow:0 15px 30px rgba(0,0,0,.2);margin-bottom:25px;text-align:left}
+  .marco img{width:100%;border-radius:2px;display:block}
+  .cuadro{height:260px;border-radius:2px;background:linear-gradient(to bottom,#2b5ac2 0%,#2b5ac2 30%,#7b4bc4 30%,#7b4bc4 50%,#ff6fae 50%,#ff6fae 70%,#1a2a5a 70%);position:relative;overflow:hidden}
+  .sol{position:absolute;left:50%;top:58%;width:55px;height:55px;background:#ffd9a0;border-radius:50%;transform:translateX(-50%)}
+  .leyenda{font-size:14px;color:#555;padding:12px 5px 0}
+  .leyenda b{color:#111;font-size:17px}
+  .polaroid{background:#fff;padding:12px 12px 45px;box-shadow:0 15px 30px rgba(0,0,0,.25);transform:rotate(-2deg);margin:30px auto;max-width:420px;text-align:center;position:relative}
+  .polaroid .foto{height:260px;background:linear-gradient(to bottom,#1e2a7a,#6a3fb5,#ff5e8a,#ff9a3d);position:relative;overflow:hidden}
+  .polaroid span{position:absolute;bottom:8px;left:0;right:0;font-family:Arial;font-size:14px;letter-spacing:2px}
+  .botones{padding:20px}
+  .boton{display:block;max-width:350px;margin:12px auto;padding:15px;border-radius:30px;text-decoration:none;font-weight:bold;font-family:Arial;color:white}
+  .whats{background:#25D366}
+  .insta{background:#111}
+  .firma{padding:25px;color:#999;font-size:13px;font-family:Arial}
 </style>
 </head>
 <body>
-<header>
-<h1>🌊 THEL BELAS 🎨</h1>
-<p>Mi cuadro del mar en atardecer<br>Del azul del mar hasta el morado</p>
-</header>
 
-<div class="cuadro">
-<h2>Mi Obra - Atardecer en el Mar</h2>
-<p>Óleo sobre lienzo. A medio pintar, con el alma completa.</p>
-<p>Azul del mar, morado del cielo, y mi corazón en medio.</p>
-<p><b>Precio: Pregunta por WhatsApp</b></p>
+<div class="top">
+  <h1>Thebelaspro</h1>
+  <p>Fotografía · Pintura · Diseño</p>
 </div>
 
-<a class="boton" href="https://wa.me/521XXXXXXXXXX">📱 PEDIR POR WHATSAPP</a>
-<a class="boton boton2" href="https://www.instagram.com/the_belas_mas_pro">📸 VER MI INSTAGRAM</a>
+<div class="galeria">
 
-<p style="padding:20px;">Hecho con amor por Belas - El Uno, Cuatro en Uno</p>
+  <div class="marco">
+    <div class="cuadro"><div class="sol"></div></div>
+    <div class="leyenda"><b>Mi cuadro del mar en atardecer</b><br>Del azul del mar hasta el morado. Hecho con amor, mi chig. Cada color es un atardecer que viví.</div>
+  </div>
+
+  <div class="polaroid">
+    <div class="foto"></div>
+    <span>f/2.8 &nbsp; 1/125 &nbsp; ISO 200</span>
+    <div class="leyenda" style="text-align:center"><b>El momento exacto</b><br>Cuando el sol toca el mar.</div>
+  </div>
+
+  <div class="botones">
+    <a class="boton whats" href="https://wa.me/521XXXXXXXXXX">💚 PEDIR POR WHATSAPP</a>
+    <a class="boton insta" href="https://instagram.com/the_belas_mas_pro">📸 VER MI INSTAGRAM</a>
+  </div>
+
+</div>
+
+<div class="firma">Hecho con amor por Thebelaspro ❤️</div>
+
 </body>
 </html>
