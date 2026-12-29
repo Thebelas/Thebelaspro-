@@ -17,6 +17,32 @@ main{max-width:980px;margin:auto;padding:10px 18px 40px}section{margin:55px 0}h2
 .sobre p{font-family:Arial;color:#666;font-size:19px;line-height:1.6}.anos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-top:1px solid #ccc;padding-top:25px}.anos b{font-size:42px;font-weight:400}.anos span{display:block;font-family:Arial;color:#777;margin-top:8px}
 .botones{padding:10px 18px 55px}.boton{display:block;max-width:390px;margin:13px auto;padding:16px;border-radius:30px;text-align:center;text-decoration:none;font-family:Arial;font-weight:700;color:#fff}.yt{background:#f00}.insta{background:#111}.whats{background:#25D366}.foto{background:#e6a800}
 footer{text-align:center;color:#888;font-family:Arial;padding:25px;border-top:1px solid #ddd}
+body {
+  background: #0a0a0a;
+  color: #f5e9c9;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 60px 20px;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('tu-foto.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: blur(18px) brightness(0.35);
+  transform: scale(1.1);
+  z-index: 0;
+}
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
 </style></head><body>
 <header class="hero"><div class="b13">B13</div><div class="frase">fotógrafo con alma de pintor y oficio de diseñador</div><img class="portada" src="portada.jpg" alt="Thebelaspro"></header>
 <nav><a href="#galeria">Galería</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav>
